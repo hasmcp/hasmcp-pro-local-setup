@@ -1,0 +1,18 @@
+{
+    "organizations": [
+        {
+            "id": "0",
+            "createdAt": "2026-02-01T21:29:35.186799Z",
+            "updatedAt": "2026-02-02T01:50:25.006854Z",
+            "status": "active",
+            "name": "HasMCP Pro",
+            "ownerEmail": "root@hasmcp",
+            "subscription": {
+                "plan": "pro_monthly"
+            },
+            "meta": {
+                "role": "organization_owner"
+            }
+        }
+    ]
+}
